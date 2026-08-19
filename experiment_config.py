@@ -14,6 +14,8 @@ MODEL_IMAGE_SIZE = 512
 NUM_CLASSES = 1
 
 # 正式实验统一轮数。LR_DROP_EPOCH 在最后 25 轮前衰减一次学习率。
+#LR_DROP_EPOCH 不会自动跟随 EPOCHS，必须一起修改。可以维持“最后20～25轮降低学习率”的规则
+#200对应170～175    150对应125    100对应75～80    50对应35～40
 EPOCHS = 150
 LR_DROP_EPOCH = 125
 
